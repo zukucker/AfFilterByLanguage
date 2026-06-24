@@ -1,9 +1,9 @@
 {
-  "sw-order": {
-    "list":{
-      "languageColumn": "Language",
-      "languageFilterLabel": "Language",
-      "languageFilterPlaceholder": "Choose language..."
+    "sw-order": {
+        "list": {
+            "languageColumn": "Language",
+            "languageFilterLabel": "Language",
+            "languageFilterPlaceholder": "Choose language..."
+        }
     }
-  }
 }

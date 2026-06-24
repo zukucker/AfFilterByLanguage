@@ -1,6 +1,7 @@
 {% block sw_order_list_grid_columns %}
-    {% parent %}
-    <template #column-language={item}>
+{% parent() %}
+
+<template #column-language="{item}">
         {{item.language.name}}
     </template>
 {% endblock %}

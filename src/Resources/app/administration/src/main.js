@@ -1,1 +1,1 @@
-import './module/sw-order/page/sw-order-list/'
+import './module/sw-order/page/sw-order-list/';

@@ -1,10 +1,9 @@
 import template from './sw-order-list.html.twig';
 
-const { Criteria } = Shopware.Data;
 Shopware.Component.override('sw-order-list', {
     template,
     methods: {
-        getOrderColumns(){
+        getOrderColumns() {
             let orderColumns = this.$super('getOrderColumns');
             orderColumns.push({
                 property: 'language',
@@ -12,8 +11,8 @@ Shopware.Component.override('sw-order-list', {
                 label: 'sw-order.list.languageColumn',
                 inlineEdit: false,
                 allowResize: true,
-                align: 'left'
-            })
+                align: 'left',
+            });
             return orderColumns;
         },
     },
@@ -40,5 +39,5 @@ Shopware.Component.override('sw-order-list', {
             };
             return filters;
         },
-    }
-})
+    },
+});
