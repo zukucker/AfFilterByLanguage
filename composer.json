@@ -1,0 +1,27 @@
+{
+    "name": "af-filter-by-language/af-filter-by-language",
+    "description": "af-filter-by-language/af-filter-by-language",
+    "type": "shopware-platform-plugin",
+    "version": "1.0.0",
+    "license": "MIT",
+    "require": {
+        "shopware/core": "~6.7.0"
+    },
+    "extra": {
+        "shopware-plugin-class": "AfFilterByLanguage\\AfFilterByLanguage",
+        "label": {
+            "de-DE": "Bestellungen Sprachfilter",
+            "en-GB": "Filter orders by Language"
+        }
+    },
+    "autoload": {
+        "psr-4": {
+            "AfFilterByLanguage\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "AfFilterByLanguage\\Tests\\": "tests/"
+        }
+    }
+}

@@ -1,0 +1,9 @@
+{
+  "sw-order": {
+    "list":{
+      "languageColumn": "Language",
+      "languageFilterLabel": "Language",
+      "languageFilterPlaceholder": "Choose language..."
+    }
+  }
+}
