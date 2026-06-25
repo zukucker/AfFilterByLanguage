@@ -1,0 +1,7 @@
+# .shopware-extension.yml
+build:
+  zip:
+    pack:
+      excludes:
+        paths:
+          - ./FilterByLanguage.png
